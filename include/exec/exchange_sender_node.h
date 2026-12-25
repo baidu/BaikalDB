@@ -288,4 +288,4 @@ private:
     std::shared_ptr<arrow::Buffer> _empty_recordbatch_buffer;
 };
 
-} // naemspace baikaldb
+} // namespace baikaldb

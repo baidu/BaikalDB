@@ -739,4 +739,4 @@ arrow::Status ExchangeReceiverVectorizedReader::ReadNext(std::shared_ptr<arrow::
     return arrow::Status::OK();
 }
 
-} // naemspace baikaldb
+} // namespace baikaldb

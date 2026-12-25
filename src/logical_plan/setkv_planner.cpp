@@ -53,7 +53,7 @@ int SetKVPlanner::plan() {
             key = key.substr(8);
         } else if (boost::algorithm::istarts_with(key, "@@isolation.")) {
             //只为了兼容mysql，所有设置事务隔离级别的sql不做任何处理
-            //如果后续需要完善次功能需要修改sql paser
+            //如果后续需要完善次功能需要修改sql parser
             key = key.substr(12);
             _ctx->succ_after_logical_plan = true;
             return 0;
@@ -79,7 +79,7 @@ int SetKVPlanner::plan() {
                 // 去掉resource_tag等特殊格式，方便建表语句的导入导出。
                 return set_sql_mode(var_assign->value);
             } else {
-                DB_WARNING("unrecoginized command: %s", _ctx->sql.c_str());
+                DB_WARNING("unrecognized command: %s", _ctx->sql.c_str());
                 _ctx->succ_after_logical_plan = true;
                 return 0;
             }
