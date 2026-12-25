@@ -280,4 +280,4 @@ private:
     ExecNode* _fetcher_store_node = nullptr;
 };
 
-} // naemspace baikaldb
+} // namespace baikaldb

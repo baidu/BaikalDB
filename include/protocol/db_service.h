@@ -176,4 +176,4 @@ private:
     bthread::Mutex                                  _finished_exchange_receiver_keys_lock;
 };
 
-} // naemspace baikaldb
+} // namespace baikaldb

@@ -21,4 +21,4 @@
 
 namespace baikaldb {
 
-} // naemspace baikaldb
+} // namespace baikaldb
